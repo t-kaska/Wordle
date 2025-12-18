@@ -127,7 +127,7 @@ public class GameEngine {
             }
             if (res[i] == 'G') System.out.print("\u001B[32m" + c + "\u001B[0m");
             else if (res[i] == 'Y') System.out.print("\u001B[33m" + c + "\u001B[0m");
-            else System.out.print("\u001B[37m" + c + "\u001B[0m"); //add color code
+            else System.out.print(c);
         }
         System.out.println();
     }
