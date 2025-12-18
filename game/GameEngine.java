@@ -32,6 +32,9 @@ public class GameEngine {
 
         while (attempts < 6) {
             System.out.print("Enter your guess: ");
+            if (!scanner.hasNextLine()) {
+                return; // nice EOF
+            }
             String guess = scanner.nextLine().trim();
 
             if (guess.length() != 5) {
