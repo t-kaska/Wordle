@@ -4,6 +4,7 @@ import java.io.*;
 import java.nio.file.*;
 import java.util.*;
 
+// read from file
 public class WordReader {
     public List<String> read() {
         List<String> words = new ArrayList<>();
