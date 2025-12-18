@@ -30,7 +30,7 @@ public class GameEngine {
         int attempts = 0;
         boolean won = false;
 
-        while (attempts < 6 && scanner.hasNextLine()) {
+        while (attempts < 6) {
             System.out.print("Enter your guess: ");
             String guess = scanner.nextLine().trim();
 
