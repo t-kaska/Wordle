@@ -19,7 +19,7 @@ public class GameEngine {
         this.words = new WordReader().read();
         this.secretWord = selectSecretWord(args);
         this.remainingLetters = initRemainingLetters();
-        this.username = promptUsername();
+        this.username = null;
     }
 
     public void run() {
@@ -27,6 +27,8 @@ public class GameEngine {
             exitPrompt();
             return;
         }
+
+        String username = promptUsername();
 
         System.out.println("Welcome to Wordle! Guess the 5-letter word.");
 
