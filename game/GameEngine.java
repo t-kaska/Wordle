@@ -13,8 +13,10 @@ public class GameEngine {
     private final String secretWord;
     private final Set<Character> remainingLetters;
     private final String username;
+    private final String[] args;
 
     public GameEngine(String[] args) {
+        this.args = args;
         this.scanner = new Scanner(System.in);
         this.words = new WordReader().read();
         this.secretWord = selectSecretWord(args);
@@ -23,6 +25,9 @@ public class GameEngine {
     }
 
     public void run() {
+        if (args.length == 0) {
+            return;
+        }
         if (secretWord == null) return;
 
         System.out.println("Welcome to Wordle! Guess the 5-letter word.");
