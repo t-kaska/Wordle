@@ -23,7 +23,10 @@ public class GameEngine {
     }
 
     public void run() {
-        if (secretWord == null) return;
+        if (secretWord == null) {
+            exitPrompt();
+            return;
+        }
 
         System.out.println("Welcome to Wordle! Guess the 5-letter word.");
 
@@ -82,7 +85,7 @@ public class GameEngine {
             int idx = Integer.parseInt(args[0]);
             if (idx >= 0 && idx < words.size()) return words.get(idx);
         } catch (Exception ignored) {}
-        return words.get(0);
+        return null;
     }
 
     private Set<Character> initRemainingLetters() {
