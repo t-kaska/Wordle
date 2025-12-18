@@ -36,7 +36,7 @@ public class GameEngine {
         boolean won = false;
 
         while (attempts < 6) {
-            System.out.print("Enter your guess: ");
+            System.out.print("Enter your guess:  ");
             if (!scanner.hasNextLine()) {
                 return; // nice EOF
             }
