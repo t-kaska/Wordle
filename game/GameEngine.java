@@ -56,15 +56,16 @@ public class GameEngine {
             }
 
             attempts++;
-            printFeedback(guess);
-            printRemainingLetters();
-            System.out.println("Attempts remaining: " + (6 - attempts));
+
 
             if (guess.equals(secretWord)) {
-                System.out.println("Congratulations! Word is correct.");
+                System.out.println("Congratulations! You've guessed the word correctly.");
                 won = true;
                 break;
             }
+            printFeedback(guess);
+            printRemainingLetters();
+            System.out.println("Attempts remaining: " + (6 - attempts));
         }
 
         if (!won) {
