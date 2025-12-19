@@ -25,9 +25,9 @@ public class Stats {
                 String[] p = line.split(",");
                 if (p.length == 4 && p[0].equals(username)) {
                     games++;
+                    totalAttempts += Integer.parseInt(p[2]); // always count attempts
                     if (p[3].equals("win")) {
                         wins++;
-                        totalAttempts += Integer.parseInt(p[2]);
                     }
                 }
             }
