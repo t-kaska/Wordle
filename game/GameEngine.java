@@ -12,7 +12,7 @@ public class GameEngine {
     private final List<String> words;
     private final String secretWord;
     private final Set<Character> remainingLetters;
-    private final String username;
+    private String username; // fix
 
     public GameEngine(String[] args) {
         this.scanner = new Scanner(System.in);
@@ -28,7 +28,7 @@ public class GameEngine {
             return;
         }
 
-        String username = promptUsername();
+        this.username = promptUsername(); // fix
 
         System.out.println("Welcome to Wordle! Guess the 5-letter word.");
 
