@@ -127,14 +127,18 @@ public class GameEngine {
             }
             if (res[i] == 'G') System.out.print("\u001B[32m" + c + "\u001B[0m");
             else if (res[i] == 'Y') System.out.print("\u001B[33m" + c + "\u001B[0m");
-            else System.out.print(c);
+            else System.out.print("\u001B[37m" + c + "\u001B[0m");
         }
         System.out.println();
     }
 
     private void printRemainingLetters() {
         System.out.print("Remaining letters: ");
-        for (char c : remainingLetters) System.out.print(c + " ");
+        Iterator<Character> it = remainingLetters.iterator();
+        while (it.hasNext()) {
+            System.out.print(it.next());
+            if (it.hasNext()) System.out.print(" ");
+        }
         System.out.println();
     }
 
