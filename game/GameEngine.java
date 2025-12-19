@@ -73,7 +73,7 @@ public class GameEngine {
 
         new Stats().record(new GameResult(username, secretWord, attempts, won));
         showStatsPrompt();
-        exitPrompt();
+        return;
     }
 
     private String promptUsername() {
